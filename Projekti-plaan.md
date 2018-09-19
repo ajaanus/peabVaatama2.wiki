@@ -1,6 +1,6 @@
 **Milliseid tehnoloogiaid ja kodeerimiskeeli oleme otsustanud kasutada?**
 
-Kasutame järgnevaid vahendeid: Postgres + Spring Boot (Java) + Gradle + Lombok + HTML + JavaScript (AngularJS) + CSS (+ võib-olla ka PHP)
+Kasutame järgnevaid vahendeid: Postgres + Spring Boot (Java) + HTML + JavaScript (AngularJS) + CSS (+ võib-olla ka PHP)
 
 **Tiimi liikmed:**
 
@@ -21,7 +21,19 @@ Meie meeskonnas jagunevad rollid enamvähem võrdselt. Meil on üks liige, kes o
 * Prototüüp (tähtajaline, 1. etapp) (3p)
 * Projektiplaan (tähtajaline, 1. etapp) (5p)
 
-**II etapp (kokku 9p)**
+**II etapp (kokku 20.2p)**
+
+* Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp) (5p)
+* Andmete salvestamine andmebaasi (1p + 0.4p)
+* Andmebaasi andmete esitamine (sh. JOIN lause) (1p + 0.4p)
+* Interaktiivne ehk rakendusesisene abiinfo (1p + 0.4p)
+* (X)HTML kehtivus (2p)
+* CSS kehtivus (2p)
+* Kujundus, sisu ja loogika on eraldatud (2p)
+* Aknasuuruste tugi (1p)
+* Vastavus WCAG 2.0 standardile (2p)
+* Veebilehitsejate tugi (1p)
+* Heade praktikate järgimine (2p)
 
 **III etapp (kokku 9p)**
 
@@ -30,4 +42,3 @@ Meie meeskonnas jagunevad rollid enamvähem võrdselt. Meil on üks liige, kes o
 **V etapp (kokku 9p)**
 
 **VI etapp (kokku 9p)**
-
