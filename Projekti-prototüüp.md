@@ -10,6 +10,7 @@ Siin on erinevad kuvad, mida veebilehe kasutaja näeb.
 <a href="https://ibb.co/jVuT4z"><img src="https://preview.ibb.co/hf9HxK/M_ngud.png" alt="M_ngud" border="0"></a><br /><br />
 
 **Turniirid** - siin on võimalik tutvuda toimuvate/toimunud turniiridega, sõnadele on võimalik peale klikkida
+
 <a href="https://ibb.co/buYAHK"><img src="https://preview.ibb.co/gBveBe/Turniirid.png" alt="Turniirid" border="0"></a><br /><br />
 
 **Statistika** - siia ilmub vastava mängu statistika, a'la kes võitis kõige rohkem, kes kaotas järjest kõige rohkem jne
