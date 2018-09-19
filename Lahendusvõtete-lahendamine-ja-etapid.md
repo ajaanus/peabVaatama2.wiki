@@ -3,3 +3,7 @@
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
 * Projektiplaan (5p) 
+
+**2. Etapp** lahendatud lahendusvõtted:
+
+* Hetkel puuduvad
