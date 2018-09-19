@@ -4,11 +4,9 @@ Kasutame järgnevaid vahendeid: Postgres + Spring Boot (Java) + HTML + JavaScrip
 
 **Tiimi liikmed:**
 
-Jaanus Arukask
-
-Aron Eric Miljan
-
-Kalle Jõgeva
+* Jaanus Arukask
+* Aron Eric Miljan
+* Kalle Jõgeva
 
 
 **Meeskonna ja rolli kirjeldus**
