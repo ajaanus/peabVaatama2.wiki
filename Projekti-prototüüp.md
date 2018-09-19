@@ -23,6 +23,7 @@ Siin on erinevad kuvad, mida veebilehe kasutaja näeb.
 <a href="https://ibb.co/fBWmre"><img src="https://preview.ibb.co/eevCWe/Kontaktid.png" alt="Kontaktid" border="0"></a><br /><br />
 
 **Logi sisse** - võimalik sisse logida, et saaks turniiridele registreeruda (vb ID kaardiga) ja osalustasu maksta
+
 <a href="https://ibb.co/ds0PcK"><img src="https://preview.ibb.co/mqP6re/Logisisse.png" alt="Logisisse" border="0"></a><br /><br />
 
 **Registreerumine** - konto loomise standardleht, vajalik igale inimesele individuaalse kasutaja loomiseks
