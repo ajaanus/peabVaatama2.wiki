@@ -17,5 +17,19 @@ Meie meeskonnas jagunevad rollid enamvähem võrdselt. Meil on üks liige, kes o
 
 ## Ajakava:
 
+**I etapp (kokku 9p)**
 
+* Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) (1p)
+* Prototüüp (tähtajaline, 1. etapp) (3p)
+* Projektiplaan (tähtajaline, 1. etapp) (5p)
+
+**II etapp (kokku 9p)**
+
+**III etapp (kokku 9p)**
+
+**IV etapp (kokku 9p)**
+
+**V etapp (kokku 9p)**
+
+**VI etapp (kokku 9p)**
 
