@@ -1,6 +1,6 @@
 **Milliseid tehnoloogiaid ja kodeerimiskeeli oleme otsustanud kasutada?**
 
-Kasutame järgnevaid vahendeid: Postgres + Spring Boot (Java) + HTML + JavaScript (AngularJS) + CSS (+ võib-olla ka PHP)
+Kasutame järgnevaid vahendeid: Postgres + Spring Boot (Java) + Gradle + Lombok + HTML + JavaScript (AngularJS) + CSS (+ võib-olla ka PHP)
 
 **Tiimi liikmed:**
 
