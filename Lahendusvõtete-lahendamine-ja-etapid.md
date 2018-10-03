@@ -7,3 +7,4 @@
 **2. Etapp** lahendatud lahendusvõtted:
 
 * Rakenduse ülesseadmine testkeskkonda (5p)
+* Mingid punktid pidid veel olema (SSL või SSH midagi)
