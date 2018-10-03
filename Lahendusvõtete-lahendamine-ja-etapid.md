@@ -6,4 +6,4 @@
 
 **2. Etapp** lahendatud lahendusvõtted:
 
-* Hetkel puuduvad
+* Rakenduse ülesseadmine testkeskkonda (5p)
