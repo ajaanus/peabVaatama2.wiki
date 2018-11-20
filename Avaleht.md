@@ -1,1 +1,1 @@
-Meie veebiprojektiga võib tutvuda lähemalt aadressil: https://peabvaatama2.herokuapp.com/ (see hetkel ei tööta, pole veebilehte tehtud) või siis ajutiselt näiteks alamlehel https://peabvaatama2.herokuapp.com/midaiganes2
+Meie veebiprojektiga võib tutvuda lähemalt aadressil: https://peabvaatama2.herokuapp.com/ ja peabvaatama.ga
