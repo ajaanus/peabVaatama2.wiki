@@ -1,1 +1,1 @@
-Meie veebiprojektiga võib tutvuda lähemalt aadressil: https://peabvaatama2.herokuapp.com/ ja peabvaatama.ga
+Meie veebiprojektiga võib tutvuda lähemalt aadressil: https://peabvaatama2.herokuapp.com/ ja https://peabvaatama.ga
