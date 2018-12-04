@@ -10,3 +10,11 @@ Veeebilehe jõudlust testisime läbi sellise teenuse nagu LoadImpact, mida oli v
 ![](https://i.gyazo.com/60f955895100c37076f99fb8ad2f8f03.png)
 
 Testi jooksul tehti virtuaalkasutajate poolt kuni 15 requesti sekundis ja üldiselt reuestide arvu suurenemisega ei tundunud jõudlus kahanevat, kui üks response time spike 34ms peale välja arvata. Keskmine response time oli 14ms. 
+
+## Optimiseerimine
+
+Üritasime ka Google PageSpeed Insights testi, mille tulemused olid järgmised.
+
+![](https://i.gyazo.com/93bd88e55a9b54bafb6365f9f1036a2a.png)
+
+Kuna meie leht on üsna primitiivne, siis selle testi tulemuste põhjal ei olnud optimiseerimine vajalik.
